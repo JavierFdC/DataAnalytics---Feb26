@@ -8,7 +8,7 @@ El curso combina **conceptos teóricos, análisis con Python, exploración de da
 
 # Estructura del Curso
 
-El curso está organizado en **8 bloques temáticos**, con un total aproximado de **55 sesiones**.
+El curso está organizado en **11 bloques temáticos**, con un total aproximado de **81 sesiones**.
 
 ---
 
@@ -20,14 +20,14 @@ El curso está organizado en **8 bloques temáticos**, con un total aproximado d
 
 ---
 
-## BLOQUE 2 — Estadística Aplicada y Conceptos Clave
+## BLOQUE 2 - Estadística Aplicada y Conceptos Clave
 
 - Estadística descriptiva resumida y visualización de datos  
 - Probabilidad, combinatoria y teoría de conjuntos  
 
 ---
 
-## BLOQUE 3 — EDA y Python Integrado
+## BLOQUE 3 - EDA y Python Integrado
 
 - EDA: Metodología y enfoque profesional  
 - Limpieza de datos con Python: valores nulos, duplicados, tipos de datos  
@@ -44,7 +44,7 @@ El curso está organizado en **8 bloques temáticos**, con un total aproximado d
 
 ---
 
-## BLOQUE 4 — Excel y Dashboarding
+## BLOQUE 4 - Excel y Dashboarding
 
 - Excel: transformación y limpieza avanzada  
 - Excel: análisis de datos con tablas dinámicas  
@@ -76,26 +76,32 @@ El curso está organizado en **8 bloques temáticos**, con un total aproximado d
 
 ---
 
-## BLOQUE 7 — Power BI
+## BLOQUE 7 - Power BI
 - Instalación, entorno y conceptos básicos
 - Carga y transformación de datos (Power Query)
 - Modelado de datos (dimensiones, relaciones y medidas)
 - DAX básico: medidas, funciones y casos prácticos
-- Modelado estrella y copo de nieve
-- Tablas de fechas y calendario
-- Medidas avanzadas y funciones CALCULATE
 - Visualización de datos y diseño de dashboards
 - DAX intermedio (CALCULATE, FILTER, ALL)
 - Time intelligence (DATEADD, YTD, YoY)
-- Power BI Service (publicación, compartición y actualización programada)
+- DAX avanzado (variables e iteradores)
+- Modelado estrella y copo de nieve
+- Jerarquías, granularidad y formato de datos
+- Tablas de fechas y calendario
+- Power Query avanzado (parámetros y M)
+- Power BI Service (publicación y compartición)
+- Puertas de enlace y actualización programada
 - Seguridad a nivel de fila (RLS)
 - Slicers y filtros (tres niveles de alcance)
 - Field Parameters (dimensiones y medidas intercambiables)
 - Bookmarks, botones y navegación avanzada
+- Visualizaciones avanzadas y diseño profesional
+- Reportes paginados (Report Builder)
+- Proyecto final – dashboard empresarial
 
 ---
 
-## BLOQUE 8 — Tableau
+## BLOQUE 8 - Tableau
 - Instalación, configuración e interfaz de trabajo
 - Conexión de datos (Excel, CSV, bases de datos)
 - Creación de visualizaciones: gráficos fundamentales
@@ -106,7 +112,7 @@ El curso está organizado en **8 bloques temáticos**, con un total aproximado d
 - LOD Expressions (FIXED, INCLUDE, EXCLUDE)
 - Parámetros, acciones, navegación y seguridad
 - Mapas geoespaciales, rendimiento y extractos (.hyper)
-- Proyecto práctico: dashboard interactivo  
+- Proyecto práctico: dashboard interactivo
 
 ---
 
@@ -151,6 +157,16 @@ El repositorio incluye:
 - Datasets para ejercicios
 - Material de práctica
 - Proyectos
+
+---
+
+# Contacto
+
+Para dudas sobre el material o el curso:
+
+- Email: [javier@ext.thepower.education](mailto:javier@ext.thepower.education)
+- Discord de la escuela: `javierprometeo`
+- LinkedIn: [Javier Fernández de Cara](https://www.linkedin.com/in/javierfdezcara/)
 
 ---
 
